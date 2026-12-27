@@ -1,10 +1,5 @@
 [
   {
-    "date": "2025-12-21T01:42:13.215665",
-    "test_failures": {},
-    "effectiveness": {}
-  },
-  {
     "date": "2025-12-28T01:47:01.390516",
     "test_failures": {},
     "effectiveness": {}
@@ -261,6 +256,11 @@
   },
   {
     "date": "2026-12-20T03:41:39.907146",
+    "test_failures": {},
+    "effectiveness": {}
+  },
+  {
+    "date": "2026-12-27T04:22:02.279848",
     "test_failures": {},
     "effectiveness": {}
   }
